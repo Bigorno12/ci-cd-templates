@@ -60,7 +60,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Java Environment
-        uses: Bigorno12/ci-cd-templates/.github/actions/java-setup@4db31038da45aca8f6169a43924abc6efea9b72c
+        uses: Bigorno12/ci-cd-templates/.github/actions/java-setup@2bd76a1a7ad263c9404e4dee47ba962b7504e53a
         with:
           java-version: ${{ inputs.java-version }}
           cache-type: ${{ inputs.cache-type }}
